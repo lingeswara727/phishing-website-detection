@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f172a 0%, #020617 100%);
+  color: #e2e8f0;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.4);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 2rem;
+  color: #f8fafc;
+}
+
+p {
+  margin-top: 0;
+  line-height: 1.65;
+  color: #cbd5e1;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #94a3b8;
+}
+
+input[type='text'] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: #0f172a;
+  color: #e2e8f0;
+  margin-bottom: 18px;
+}
+
+button {
+  width: 100%;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 12px;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #22d3ee;
+}
+
+.alert {
+  background: #7f1d1d;
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  color: #ffe4e6;
+}
+
+.footer-note {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.result-card {
+  text-align: center;
+}
+
+.url-display {
+  margin-bottom: 18px;
+  color: #cbd5e1;
+  word-break: break-word;
+}
+
+.result-box {
+  margin: 22px auto;
+  padding: 22px;
+  border-radius: 16px;
+  max-width: 320px;
+  display: grid;
+  gap: 12px;
+}
+
+.result-box.safe {
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.32);
+}
+
+.result-box.danger {
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.26);
+}
+
+.label {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.confidence {
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+
+.feature-summary {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.feature-summary h2 {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.feature-summary ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-summary li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 28px;
+  text-decoration: none;
+  color: #38bdf8;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}

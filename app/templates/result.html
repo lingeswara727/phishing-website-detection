@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card result-card">
+            <h1>URL Analysis Result</h1>
+            <p class="url-display">{{ url }}</p>
+            <div class="result-box {{ 'danger' if result.label == 'Phishing' else 'safe' }}">
+                <span class="label">{{ result.label }}</span>
+                <span class="confidence">Confidence: {{ result.confidence }}%</span>
+            </div>
+            <div class="feature-summary">
+                <h2>Extracted Features</h2>
+                <ul>
+                    {% for key, value in result.features.items() %}
+                    <li><strong>{{ key }}:</strong> {{ value }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <a class="back-link" href="/">Analyze another URL</a>
+        </div>
+    </div>
+</body>
+</html>

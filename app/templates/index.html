@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Website Detector</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Phishing Website Detector</h1>
+            <p>Enter a URL and check if it looks like phishing or legitimate.</p>
+            {% if error %}
+            <div class="alert">{{ error }}</div>
+            {% endif %}
+            <form action="/predict" method="post">
+                <label for="url_text">Website URL</label>
+                <input type="text" id="url_text" name="url_text" placeholder="https://example.com" required>
+                <button type="submit">Analyze URL</button>
+            </form>
+            <div class="footer-note">
+                This app uses URL analysis and machine learning to classify suspicious links.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
